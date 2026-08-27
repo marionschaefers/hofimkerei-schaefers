@@ -1,0 +1,21 @@
+# Raw design drafts / working files - not used by the live site,
+# not meant for the public repo (label drafts, business card, portfolio, zips)
+*.zip
+Foto *.png
+Etikett Rapshonig.png
+Logo Hofimkerei.png
+Rezeptheft Honig.png
+Met und Liköretikettvorschläge.png
+Premium-Rapshonig im Glas geschniegelt.png
+produktporfolio hofimkerei schäfers.png
+Hofimkerei Schäfers_ Mehr als Honig*.png
+1.png
+2.png
+
+# Local tooling, not part of the site itself
+.claude/
+split_collage.py
+
+# OS/editor cruft
+Thumbs.db
+.DS_Store

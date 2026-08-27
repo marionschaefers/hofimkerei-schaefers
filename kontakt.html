@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt - Hofimkerei Schäfers</title>
+  <meta name="description" content="Mit uns Kontakt aufnehmen - wir freuen uns über deine Nachricht." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo-wordmark">Hofimkerei Schäfers</a>
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="produkte.html">Produkte</a></li>
+        <li><a href="ueber-uns.html">Unsere Hofimkerei</a></li>
+        <li><a href="wissen.html">Wissen</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="shop.html" class="btn btn-gold nav-cta">Shop</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ SEITENKOPF ══ -->
+<section class="section page-intro">
+  <div class="section-inner">
+    <span class="section-eyebrow">Kontakt</span>
+    <h1>Mit uns Kontakt<br>aufnehmen</h1>
+    <p class="lede">
+      Du hast eine Frage zu unserem Honig, unseren Produkten oder einer
+      Bestellung? Schreib uns einfach - wir melden uns so schnell wie möglich.
+    </p>
+  </div>
+</section>
+
+<!-- ══ FORMULAR + KONTAKTDATEN ── -->
+<section class="section" style="padding-top:1rem;">
+  <div class="section-inner contact-layout">
+
+    <form id="contact-form">
+      <!-- Web3Forms: kostenloser Formular-Versand ohne eigenen Server.
+           Auf web3forms.com mit der E-Mail-Adresse anmelden, den zugeschickten
+           Access Key hier eintragen (ersetzt den Platzhalter unten). -->
+      <input type="hidden" name="access_key" value="c6ad685d-f350-44ee-8a94-0f5ce3182442" />
+      <input type="hidden" name="subject" value="Neue Nachricht über die Website - Hofimkerei Schäfers" />
+      <input type="checkbox" name="botcheck" style="display:none;" />
+
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div class="form-field">
+        <label for="email">E-Mail</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-field">
+        <label for="message">Nachricht</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+
+      <p class="form-note">
+        Wir verwenden deine Angaben ausschließlich zur Bearbeitung deiner
+        Anfrage. Weitere Informationen findest du in unserer
+        <a href="datenschutz.html">Datenschutzerklärung</a>.
+      </p>
+
+      <button type="submit" class="btn btn-gold">Nachricht senden</button>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
+
+    <div id="form-success" class="form-success" hidden>
+      <h2>Vielen Dank für deine Nachricht!</h2>
+      <p>Deine Nachricht wurde erfolgreich übermittelt. Wir melden uns so schnell wie möglich bei dir.</p>
+      <a href="index.html" class="btn btn-outline">Zurück zur Startseite</a>
+    </div>
+
+    <div class="contact-info">
+      <h3>Direkt erreichbar</h3>
+      <address>
+        Hofimkerei Schäfers<br>
+        Winkelhorster Str. 3<br>
+        59329 Wadersloh-Liesborn<br><br>
+        Telefon: <a href="tel:+4902523953829">02523&nbsp;953829</a><br>
+        E-Mail: <a href="mailto:info@hofimkerei-schaefers.de">info@hofimkerei-schaefers.de</a>
+      </address>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Hofimkerei Schäfers" class="footer-logo" />
+    </div>
+
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p class="footer-address">
+        Winkelhorster Str. 3<br>
+        59329 Wadersloh-Liesborn<br>
+        <a href="tel:+4902523953829">02523&nbsp;953829</a><br>
+        <a href="mailto:info@hofimkerei-schaefers.de">info@hofimkerei-schaefers.de</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Hofimkerei Schäfers</span>
+    <span class="footer-legal"><a href="paulinas-bienenwelt.html">Paulinas Bienenwelt</a><span class="sep">|</span><a href="impressum.html">Impressum</a><span class="sep">|</span><a href="datenschutz.html">Datenschutz</a><span class="sep">|</span><a href="agb.html">AGB</a></span>
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('nav-menu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+</script>
+<script src="cursor.js"></script>
+<script src="consent.js"></script>
+<script src="contact-form.js"></script>
+
+</body>
+</html>

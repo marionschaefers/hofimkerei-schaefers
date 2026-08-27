@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rezepte mit Honig - Hofimkerei Schäfers</title>
+  <meta name="description" content="Süße und herzhafte Rezepte mit Honig - vom schnellen Frühstück bis zu Marinaden, Dressings, Backideen und besonderen Genussmomenten." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo-wordmark">Hofimkerei Schäfers</a>
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="produkte.html">Produkte</a></li>
+        <li><a href="ueber-uns.html">Unsere Hofimkerei</a></li>
+        <li><a href="wissen.html">Wissen</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="shop.html" class="btn btn-gold nav-cta">Shop</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ SEITENKOPF ══ -->
+<section class="section page-intro">
+  <div class="section-inner">
+    <span class="section-eyebrow">Rezepte &amp; Genuss</span>
+    <h1>Genuss mit Honig</h1>
+    <p class="lede">
+      Honig kann viel mehr als Frühstücksbrot. Entdecke süße und
+      herzhafte Rezepte mit Honig - vom schnellen Dressing bis zu
+      Marinaden und Backideen.
+    </p>
+  </div>
+</section>
+
+<!-- ══ REZEPTE ══ -->
+<section class="section" style="padding-top:1rem;">
+  <div class="section-inner">
+    <div class="rezept-grid">
+
+      <a href="honig-senf-dressing.html" class="rezept-card">
+        <div class="rezept-image">
+          <img src="images/rezepte/dressing-hero.jpg" alt="Honig-Senf-Dressing" />
+        </div>
+        <div class="rezept-body">
+          <h3>Honig-Senf-Dressing</h3>
+          <span class="wissen-more">Weiterlesen →</span>
+        </div>
+      </a>
+
+      <a href="ofengemuese-honig-kraeuter-marinade.html" class="rezept-card">
+        <div class="rezept-image">
+          <img src="images/rezepte/ofengemuese-hero.jpg" alt="Ofengemüse mit Honig-Kräuter-Marinade" />
+        </div>
+        <div class="rezept-body">
+          <h3>Ofengemüse mit Honig-Kräuter-Marinade</h3>
+          <span class="wissen-more">Weiterlesen →</span>
+        </div>
+      </a>
+
+      <a href="buttermilchwaffeln-mit-honig.html" class="rezept-card">
+        <div class="rezept-image">
+          <img src="images/rezepte/waffeln-hero.jpg" alt="Buttermilchwaffeln mit Honig" />
+        </div>
+        <div class="rezept-body">
+          <h3>Buttermilchwaffeln mit Honig</h3>
+          <span class="wissen-more">Weiterlesen →</span>
+        </div>
+      </a>
+
+      <a href="warmer-ziegenkaese-walnuesse-honig.html" class="rezept-card">
+        <div class="rezept-image">
+          <img src="images/rezepte/ziegenkaese-hero.jpg" alt="Warmer Ziegenkäse mit Walnüssen und Honig" />
+        </div>
+        <div class="rezept-body">
+          <h3>Warmer Ziegenkäse mit Walnüssen und Honig</h3>
+          <span class="wissen-more">Weiterlesen →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABSCHLUSS-CTA ══ -->
+<section class="closing-cta">
+  <h2>Du hast Fragen?</h2>
+  <a href="kontakt.html" class="btn btn-gold">Mit uns Kontakt aufnehmen</a>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Hofimkerei Schäfers" class="footer-logo" />
+    </div>
+
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p class="footer-address">
+        Winkelhorster Str. 3<br>
+        59329 Wadersloh-Liesborn<br>
+        <a href="tel:+4902523953829">02523&nbsp;953829</a><br>
+        <a href="mailto:info@hofimkerei-schaefers.de">info@hofimkerei-schaefers.de</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Hofimkerei Schäfers</span>
+    <span class="footer-legal"><a href="paulinas-bienenwelt.html">Paulinas Bienenwelt</a><span class="sep">|</span><a href="impressum.html">Impressum</a><span class="sep">|</span><a href="datenschutz.html">Datenschutz</a><span class="sep">|</span><a href="agb.html">AGB</a></span>
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('nav-menu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+</script>
+<script src="cursor.js"></script>
+<script src="consent.js"></script>
+
+</body>
+</html>
