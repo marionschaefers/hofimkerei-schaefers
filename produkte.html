@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Produkte - Hofimkerei Schäfers</title>
+  <title>Hofhonig - Hofimkerei Schäfers</title>
   <meta name="description" content="Cremiger Honig aus eigener Ernte - vier Sorten, in 250 g und 500 g Gläsern." />
   <link rel="icon" type="image/png" href="images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,9 +19,9 @@
     <a href="index.html" class="logo-wordmark">Hofimkerei Schäfers</a>
     <nav>
       <ul id="nav-menu">
-        <li><a href="produkte.html">Produkte</a></li>
         <li><a href="ueber-uns.html">Unsere Hofimkerei</a></li>
         <li><a href="wissen.html">Wissen</a></li>
+        <li><a href="paulinas-bienenwelt.html">Paulinas Bienenwelt</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
         <li><a href="shop.html" class="btn btn-gold nav-cta">Shop</a></li>
       </ul>
@@ -35,11 +35,12 @@
 <!-- ══ SEITENKOPF ══ -->
 <section class="section page-intro">
   <div class="section-inner">
-    <span class="section-eyebrow">Produkte</span>
-    <h1>Unser Honig</h1>
+    <span class="section-eyebrow"><a href="shop.html" style="color:inherit;">Shop</a> · Hofhonig</span>
+    <h1>Hofhonig</h1>
     <p class="lede">
-      Vier Sorten, geprägt von Blüte, Standort und Jahreszeit - sorgfältig
-      geerntet und cremig gerührt. Erhältlich in 250 g und 500 g Gläsern.
+      Geprägt von Blüte, Standort und Jahreszeit - sorgfältig geerntet und
+      cremig gerührt. Erhältlich in 250 g und 500 g Gläsern, unsere Limited
+      Edition ausschließlich in 250 g.
     </p>
     <p class="form-note" style="margin-bottom:0;">
       Unser Honig entsteht in kleinen Mengen aus eigener Ernte - Angebot
@@ -58,22 +59,184 @@
           <span class="placeholder-text">Foto folgt</span>
         </div>
         <div class="product-body">
-          <h3>Frühjahrsblüte</h3>
-          <p>Mild und hell - die erste Ernte des Jahres, geprägt von den frühen Blüten rund um den Hof.</p>
-          <div class="product-sizes">
-            <div class="product-size">
-              <span class="size-label">250 g</span>
-              <span class="size-price">6,99 €</span>
-            </div>
-            <div class="product-size">
-              <span class="size-label">500 g</span>
-              <span class="size-price">10,90 €</span>
-            </div>
-          </div>
-          <div class="product-footer">
-            <span class="entsteht-status">Bald bestellbar</span>
-          </div>
-          <!-- Sobald der Shopify Buy Button eingerichtet ist, kommt der Embed-Code hier rein -->
+          <h3>Frühjahrsblütenhonig</h3>
+          <p>Feincremig und blumig - die erste Ernte des Jahres, geprägt von den frühen Blüten rund um den Hof.</p>
+
+          <div id="product-component-1788857918629"></div>
+          <script type="text/javascript">
+          /*<![CDATA[*/
+          (function () {
+            var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+            if (window.ShopifyBuy) {
+              if (window.ShopifyBuy.UI) {
+                ShopifyBuyInit();
+              } else {
+                loadScript();
+              }
+            } else {
+              loadScript();
+            }
+            function loadScript() {
+              var script = document.createElement('script');
+              script.async = true;
+              script.src = scriptURL;
+              (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+              script.onload = ShopifyBuyInit;
+            }
+            function ShopifyBuyInit() {
+              var client = ShopifyBuy.buildClient({
+                domain: '0rmhvd-zj.myshopify.com',
+                storefrontAccessToken: 'f934c24df96b185fa2f434ad6a87d43a',
+              });
+              ShopifyBuy.UI.onReady(client).then(function (ui) {
+                ui.createComponent('product', {
+                  id: '16148419674437',
+                  node: document.getElementById('product-component-1788857918629'),
+                  moneyFormat: '%E2%82%AC%7B%7Bamount_with_comma_separator%7D%7D',
+                  options: {
+            "product": {
+              "styles": {
+                "product": {
+                  "@media (min-width: 601px)": {
+                    "max-width": "100%",
+                    "margin-left": "0px",
+                    "margin-bottom": "0px"
+                  }
+                },
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  "padding-left": "45px",
+                  "padding-right": "45px"
+                }
+              },
+              "text": {
+                "button": "In den Warenkorb"
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            },
+            "productSet": {
+              "styles": {
+                "products": {
+                  "@media (min-width: 601px)": {
+                    "margin-left": "-20px"
+                  }
+                }
+              }
+            },
+            "modalProduct": {
+              "contents": {
+                "img": false,
+                "imgWithCarousel": true,
+                "button": false,
+                "buttonWithQuantity": true
+              },
+              "styles": {
+                "product": {
+                  "@media (min-width: 601px)": {
+                    "max-width": "100%",
+                    "margin-left": "0px",
+                    "margin-bottom": "0px"
+                  }
+                },
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  "padding-left": "45px",
+                  "padding-right": "45px"
+                }
+              },
+              "googleFonts": [
+                "Jost"
+              ],
+              "text": {
+                "button": "In den Warenkorb"
+              }
+            },
+            "option": {},
+            "cart": {
+              "styles": {
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  }
+                }
+              },
+              "text": {
+                "title": "Warenkorb",
+                "empty": "Ihr Warenkorb ist leer.",
+                "notice": "Versandkosten und Rabattcodes werden an der Kasse hinzugefügt.",
+                "noteDescription": "Anmerkungen zur Bestellung",
+                "total": "Zwischensumme",
+                "button": "Zur Kasse"
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            },
+            "toggle": {
+              "styles": {
+                "toggle": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  }
+                }
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            }
+          },
+                });
+              });
+            }
+          })();
+          /*]]>*/
+          </script>
         </div>
       </div>
 
@@ -84,19 +247,182 @@
         <div class="product-body">
           <h3>Rapshonig</h3>
           <p>Feincremig und mild - unser Klassiker, perfekt aufs Frühstücksbrot.</p>
-          <div class="product-sizes">
-            <div class="product-size">
-              <span class="size-label">250 g</span>
-              <span class="size-price">6,99 €</span>
-            </div>
-            <div class="product-size">
-              <span class="size-label">500 g</span>
-              <span class="size-price">10,90 €</span>
-            </div>
-          </div>
-          <div class="product-footer">
-            <span class="entsteht-status">Bald bestellbar</span>
-          </div>
+
+          <div id="product-component-1788858976981"></div>
+          <script type="text/javascript">
+          /*<![CDATA[*/
+          (function () {
+            var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+            if (window.ShopifyBuy) {
+              if (window.ShopifyBuy.UI) {
+                ShopifyBuyInit();
+              } else {
+                loadScript();
+              }
+            } else {
+              loadScript();
+            }
+            function loadScript() {
+              var script = document.createElement('script');
+              script.async = true;
+              script.src = scriptURL;
+              (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+              script.onload = ShopifyBuyInit;
+            }
+            function ShopifyBuyInit() {
+              var client = ShopifyBuy.buildClient({
+                domain: '0rmhvd-zj.myshopify.com',
+                storefrontAccessToken: 'f934c24df96b185fa2f434ad6a87d43a',
+              });
+              ShopifyBuy.UI.onReady(client).then(function (ui) {
+                ui.createComponent('product', {
+                  id: '16148365869381',
+                  node: document.getElementById('product-component-1788858976981'),
+                  moneyFormat: '%E2%82%AC%7B%7Bamount_with_comma_separator%7D%7D',
+                  options: {
+            "product": {
+              "styles": {
+                "product": {
+                  "@media (min-width: 601px)": {
+                    "max-width": "100%",
+                    "margin-left": "0px",
+                    "margin-bottom": "0px"
+                  }
+                },
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  "padding-left": "45px",
+                  "padding-right": "45px"
+                }
+              },
+              "text": {
+                "button": "In den Warenkorb"
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            },
+            "productSet": {
+              "styles": {
+                "products": {
+                  "@media (min-width: 601px)": {
+                    "margin-left": "-20px"
+                  }
+                }
+              }
+            },
+            "modalProduct": {
+              "contents": {
+                "img": false,
+                "imgWithCarousel": true,
+                "button": false,
+                "buttonWithQuantity": true
+              },
+              "styles": {
+                "product": {
+                  "@media (min-width: 601px)": {
+                    "max-width": "100%",
+                    "margin-left": "0px",
+                    "margin-bottom": "0px"
+                  }
+                },
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  "padding-left": "45px",
+                  "padding-right": "45px"
+                }
+              },
+              "googleFonts": [
+                "Jost"
+              ],
+              "text": {
+                "button": "In den Warenkorb"
+              }
+            },
+            "option": {},
+            "cart": {
+              "styles": {
+                "button": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  }
+                }
+              },
+              "text": {
+                "title": "Warenkorb",
+                "empty": "Ihr Warenkorb ist leer.",
+                "notice": "Versandkosten und Rabattcodes werden an der Kasse hinzugefügt.",
+                "noteDescription": "Anmerkungen zur Bestellung",
+                "total": "Zwischensumme",
+                "button": "Zur Kasse"
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            },
+            "toggle": {
+              "styles": {
+                "toggle": {
+                  "font-family": "Jost, sans-serif",
+                  "color": "#17140F",
+                  "background": "linear-gradient(115deg, #E9C27A 0%, #C8862E 22%, #7A4A12 45%, #E9C27A 60%, #C8862E 78%, #A5661C 100%)",
+                  "background-size": "240% 100%",
+                  "background-position": "0% 0%",
+                  ":hover": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  },
+                  ":focus": {
+                    "color": "#17140F",
+                    "background-position": "100% 0%"
+                  }
+                }
+              },
+              "googleFonts": [
+                "Jost"
+              ]
+            }
+          },
+                });
+              });
+            }
+          })();
+          /*]]>*/
+          </script>
         </div>
       </div>
 
@@ -105,8 +431,8 @@
           <span class="placeholder-text">Foto folgt</span>
         </div>
         <div class="product-body">
-          <h3>Lindenhonig</h3>
-          <p>Cremig mit würzig-frischer Lindenblütennote.</p>
+          <h3>Lindenblütenhonig</h3>
+          <p>Feincremig und aromatisch - mit würzig-frischer Lindenblütennote.</p>
           <div class="product-sizes">
             <div class="product-size">
               <span class="size-label">250 g</span>
@@ -128,8 +454,8 @@
           <span class="placeholder-text">Foto folgt</span>
         </div>
         <div class="product-body">
-          <h3>Sommerblüte</h3>
-          <p>Rund und harmonisch - geprägt von den Blüten des Spätsommers, cremig gerührt.</p>
+          <h3>Sommerblütenhonig</h3>
+          <p>Feincremig und kräftig - geprägt von den Blüten des Spätsommers, cremig gerührt.</p>
           <div class="product-sizes">
             <div class="product-size">
               <span class="size-label">250 g</span>
@@ -146,6 +472,26 @@
         </div>
       </div>
 
+      <div class="product-card" id="dunkelgold-limited-2026">
+        <div class="product-image">
+          <span class="placeholder-text">Foto folgt</span>
+        </div>
+        <div class="product-body">
+          <span class="limited-badge">Limited Edition</span>
+          <h3>Dunkelgold - Limitierte Hofcharge 2026</h3>
+          <p>Eine außergewöhnlich dunkelgoldene Hofcharge mit kräftiger, würzig-intensiver Aromatik. Nur in kleiner Menge erhältlich.</p>
+          <div class="product-sizes">
+            <div class="product-size">
+              <span class="size-label">250 g</span>
+              <span class="size-price">9,90 €</span>
+            </div>
+          </div>
+          <div class="product-footer">
+            <span class="entsteht-status">Bald bestellbar</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -153,7 +499,10 @@
 <!-- ══ ABSCHLUSS-CTA ══ -->
 <section class="closing-cta">
   <h2>Du hast Fragen?</h2>
-  <a href="kontakt.html" class="btn btn-gold">Mit uns Kontakt aufnehmen</a>
+  <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center;">
+    <a href="shop.html" class="btn btn-outline">Zurück zum Shop →</a>
+    <a href="kontakt.html" class="btn btn-gold">Mit uns Kontakt aufnehmen</a>
+  </div>
 </section>
 
 <!-- ══ FOOTER ══ -->

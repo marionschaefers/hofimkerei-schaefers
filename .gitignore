@@ -19,3 +19,11 @@ split_collage.py
 # OS/editor cruft
 Thumbs.db
 .DS_Store
+
+# Logo-Quelldateien und Druck-/Arbeitsdateien (nicht Teil der Website)
+HOFIMKEREI SCHÄFERS LOGO*.png
+ChatGPT Image*.png
+Waffelfrühstück mit Beeren und Rapshonig.png
+geröstetes Gemüse mit Rapshonig.png
+images/qr-code-*.png
+images/visitenkarte-*.png

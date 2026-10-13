@@ -22,10 +22,12 @@
     ].join('');
 
     document.body.appendChild(banner);
+    document.body.style.paddingBottom = (banner.offsetHeight + 24) + 'px';
 
     function close(value) {
       setStored(value);
       banner.classList.add('is-hidden');
+      document.body.style.paddingBottom = '';
       setTimeout(function () { banner.remove(); }, 300);
     }
 
