@@ -27,3 +27,14 @@ Waffelfrühstück mit Beeren und Rapshonig.png
 geröstetes Gemüse mit Rapshonig.png
 images/qr-code-*.png
 images/visitenkarte-*.png
+
+# Alles lose im Hauptordner (Rechnungen, Angebote, Entwuerfe, Etiketten, Rezeptdateien) bleibt privat -
+# die Website nutzt nur Bilder aus images/
+/*.pdf
+/*.PDF
+/*.docx
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/imkerei-website.html
