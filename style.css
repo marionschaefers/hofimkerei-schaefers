@@ -1661,3 +1661,10 @@ footer {
   .wordmark-script { height: 2rem; vertical-align: -0.6rem; }
 }
 .product-details ul { padding-left: 1.1rem; line-height: 1.6; }
+
+/* Preis pro Kilo, Preishinweis, Probiertrio */
+.product-size .size-unit { display: block; font-size: 0.72rem; color: var(--ink-soft); margin-top: 0.15rem; }
+.price-note { font-size: 0.82rem; color: var(--ink-soft); margin-bottom: 1.4rem; }
+.price-note a { text-decoration: underline; }
+.product-image--trio { display: flex; gap: 0.3rem; padding: 0.6rem; background: var(--paper); }
+.product-image.product-image--trio img { flex: 1; width: 0; min-width: 0; height: 100%; object-fit: contain; }
