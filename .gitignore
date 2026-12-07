@@ -38,3 +38,6 @@ images/visitenkarte-*.png
 /*.jpeg
 /*.webp
 /imkerei-website.html
+
+# Kochbuch-Material gehoert nicht zur Website
+Kochbuch Dateien/
