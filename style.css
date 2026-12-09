@@ -1645,8 +1645,11 @@ footer {
 .design-tile figcaption { padding: 0.9rem; text-align: center; font-family: var(--font-display); letter-spacing: 0.06em; }
 
 .product-image--contain { background: var(--paper); }
+#brottuete-xl .product-image img,
 #bienentasche .product-image img,
 [id^="boemskes-"] .product-image img { object-fit: contain; padding: 0.8rem; }
+#brottuete-xl .product-image { background: #fff; }
+#brottuete-xl .product-image img { padding: 0; }
 .product-details { margin-bottom: 1rem; font-size: 0.85rem; color: var(--ink-soft); }
 .product-details summary { cursor: pointer; color: var(--gold-deep); font-weight: 600; margin-bottom: 0.5rem; }
 .product-details p { margin-bottom: 0.6rem; line-height: 1.6; }
