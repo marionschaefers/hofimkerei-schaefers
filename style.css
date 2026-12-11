@@ -1671,3 +1671,16 @@ footer {
 .price-note a { text-decoration: underline; }
 .product-image--trio { display: flex; gap: 0.3rem; padding: 0.6rem; background: var(--paper); }
 .product-image.product-image--trio img { flex: 1; width: 0; min-width: 0; height: 100%; object-fit: contain; }
+
+/* ── KUNDENSTIMME ── */
+.quote-section { padding: 4rem 2rem; }
+.customer-quote { margin: 0 auto; max-width: 640px; text-align: center; }
+.customer-quote blockquote {
+  margin: 1.2rem 0 1rem;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+  line-height: 1.4;
+  color: var(--ink);
+}
+.customer-quote figcaption { font-size: 0.88rem; color: var(--ink-soft); }
