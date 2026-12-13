@@ -1258,6 +1258,15 @@ footer {
   margin-top: auto;
 }
 
+/* Preisschilder und Beschreibungen in einer Reihe auf gleicher Höhe */
+.product-sizes ~ .product-footer { margin-top: 0; }
+@media (min-width: 660px) {
+  .product-body > h3 { min-height: calc(2lh + 1rem); }
+}
+
+.product-image { position: relative; }
+.product-image > .limited-badge { position: absolute; top: 0.8rem; left: 0.8rem; margin: 0; }
+
 /* ── RECHTSTEXTE (Impressum, Datenschutz, AGB) ── */
 .page-intro {
   padding-top: 3.5rem;
