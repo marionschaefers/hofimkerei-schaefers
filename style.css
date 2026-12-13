@@ -1648,6 +1648,7 @@ footer {
 #bienentasche .product-image img,
 [id^="boemskes-"] .product-image img { object-fit: contain; padding: 0.8rem; }
 .product-image--studio { background: #fff; }
+.product-image--kerze { aspect-ratio: 4 / 5; }
 .product-image.product-image--studio img { object-fit: contain; padding: 0; }
 .product-details { margin-bottom: 1rem; font-size: 0.85rem; color: var(--ink-soft); }
 .product-details summary { cursor: pointer; color: var(--gold-deep); font-weight: 600; margin-bottom: 0.5rem; }
