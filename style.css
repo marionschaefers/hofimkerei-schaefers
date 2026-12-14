@@ -943,7 +943,7 @@ footer {
   letter-spacing: 0.04em;
 }
 
-.footer-legal a { color: #FFFFFF; transition: color var(--transition); }
+.footer-legal a { color: #FFFFFF; transition: color var(--transition); white-space: nowrap; }
 .footer-legal a:hover { color: var(--gold); }
 .footer-legal .sep { margin: 0 0.6rem; color: var(--gold); }
 

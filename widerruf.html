@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertrag widerrufen - Hofimkerei Schäfers</title>
+  <meta name="description" content="Bestellung aus dem Onlineshop der Hofimkerei Schäfers widerrufen." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo-wordmark">Hofimkerei <img src="images/schriftzug-schaefers.png" alt="Schäfers" class="wordmark-script" /></a>
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="ueber-uns.html">Unsere Hofimkerei</a></li>
+        <li><a href="wissen.html">Wissen</a></li>
+        <li><a href="paulinas-bienenwelt.html">Paulinas Bienenwelt</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="shop.html" class="btn btn-gold nav-cta">Shop</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ SEITENKOPF ══ -->
+<section class="section page-intro">
+  <div class="section-inner">
+    <span class="section-eyebrow">Onlineshop</span>
+    <h1>Vertrag widerrufen</h1>
+    <p class="lede">
+      Hier können Sie eine Bestellung aus unserem Onlineshop widerrufen.
+      Füllen Sie das Formular aus und klicken Sie auf „Widerruf bestätigen“.
+    </p>
+  </div>
+</section>
+
+<!-- ══ WIDERRUFSFORMULAR ── -->
+<section class="section" style="padding-top:1rem;">
+  <div class="section-inner contact-layout">
+
+    <form id="widerruf-form">
+      <input type="hidden" name="access_key" value="c6ad685d-f350-44ee-8a94-0f5ce3182442" />
+      <input type="hidden" name="subject" value="WIDERRUF aus dem Onlineshop - Hofimkerei Schäfers" />
+      <input type="checkbox" name="botcheck" style="display:none;" />
+
+      <div class="form-field">
+        <label for="name">Vor- und Nachname</label>
+        <input type="text" id="name" name="name" autocomplete="name" maxlength="80" required />
+      </div>
+
+      <div class="form-field">
+        <label for="bestellung">Bestellnummer oder Bestelldatum</label>
+        <input type="text" id="bestellung" name="bestellung" maxlength="60" required />
+      </div>
+
+      <div class="form-field">
+        <label for="artikel">Welche Artikel? (leer lassen für die ganze Bestellung)</label>
+        <textarea id="artikel" name="artikel" maxlength="500"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label for="email">E-Mail für die Eingangsbestätigung</label>
+        <input type="email" id="email" name="email" autocomplete="email" maxlength="120" required />
+      </div>
+
+      <p class="form-note">
+        Wir verwenden Ihre Angaben nur, um den Widerruf zu bearbeiten. Mehr dazu
+        steht in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.
+      </p>
+
+      <button type="submit" class="btn btn-gold">Widerruf bestätigen</button>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
+
+    <div id="form-success" class="form-success" hidden>
+      <h2>Ihr Widerruf ist eingegangen</h2>
+      <p id="widerruf-beleg" style="white-space:pre-line;"></p>
+      <button type="button" class="btn btn-outline" onclick="window.print()">Drucken oder speichern</button>
+    </div>
+
+    <div class="contact-info">
+      <h3>Auch so möglich</h3>
+      <address>
+        Sie können auch per E-Mail oder Brief widerrufen:<br><br>
+        Marion Schäfers<br>
+        Hofimkerei Schäfers<br>
+        Winkelhorster Str. 3<br>
+        59329 Wadersloh-Liesborn<br><br>
+        E-Mail: <a href="mailto:info@hofimkerei-schaefers.de">info@hofimkerei-schaefers.de</a>
+      </address>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo-eckig.png" alt="Hofimkerei Schäfers" class="footer-logo" />
+    </div>
+
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p class="footer-address">
+        Winkelhorster Str. 3<br>
+        59329 Wadersloh-Liesborn<br>
+        <a href="tel:+4902523953829">02523&nbsp;953829</a><br>
+        <a href="mailto:info@hofimkerei-schaefers.de">info@hofimkerei-schaefers.de</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Hofimkerei Schäfers</span>
+    <span class="footer-legal"><a href="paulinas-bienenwelt.html">Paulinas Bienenwelt</a><span class="sep">|</span><a href="impressum.html">Impressum</a><span class="sep">|</span><a href="datenschutz.html">Datenschutz</a><span class="sep">|</span><a href="agb.html">AGB</a><span class="sep">|</span><a href="widerruf.html">Vertrag widerrufen</a></span>
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('nav-menu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+</script>
+<script src="cursor.js"></script>
+<script src="consent.js"></script>
+<script src="widerruf.js"></script>
+
+</body>
+</html>
