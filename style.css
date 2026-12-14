@@ -1271,6 +1271,11 @@ footer {
 .product-facts ~ .product-footer { margin-top: 0; }
 .product-facts ~ .product-sizes { margin-top: 0; }
 
+/* Drei Preise nebeneinander: enger, damit jede Menge in einer Zeile bleibt */
+.product-sizes:has(> :nth-child(3)) { gap: 0.4rem; }
+.product-sizes:has(> :nth-child(3)) .product-size { padding-left: 0.15rem; padding-right: 0.15rem; }
+.product-sizes:has(> :nth-child(3)) .size-label { letter-spacing: 0; white-space: nowrap; }
+
 /* ── RECHTSTEXTE (Impressum, Datenschutz, AGB) ── */
 .page-intro {
   padding-top: 3.5rem;
