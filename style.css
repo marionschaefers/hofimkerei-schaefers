@@ -1702,3 +1702,21 @@ footer {
   color: var(--ink);
 }
 .customer-quote figcaption { font-size: 0.88rem; color: var(--ink-soft); }
+
+/* ── WABEN-DEKO (Entwurf 3): große, geschachtelte, schräge, angeschnittene Waben wie auf den Etiketten ── */
+.page-intro { position: relative; overflow: hidden; }
+.page-intro > .section-inner { position: relative; z-index: 1; }
+.page-intro::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -40px;
+  width: 595px;
+  height: 442px;
+  transform: translateY(-50%);
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 520%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23E9BE62%22/%3E%3Cstop offset=%22.3%22 stop-color=%22%23C8862E%22/%3E%3Cstop offset=%22.6%22 stop-color=%22%23E0AC4E%22/%3E%3Cstop offset=%221%22 stop-color=%22%239C5A14%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22b%22 x1=%221%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23F3D58A%22/%3E%3Cstop offset=%22.5%22 stop-color=%22%23D49A3E%22/%3E%3Cstop offset=%221%22 stop-color=%22%23A9661B%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points=%22695.9,185.2 639.0,413.2 413.1,478.0 244.1,314.8 301.0,86.8 526.9,22.0%22 fill=%22url(%23a)%22/%3E%3Cpolygon points=%22639.2,201.5 596.6,372.3 427.4,420.8 300.8,298.5 343.4,127.7 512.6,79.2%22 fill=%22%23fff%22/%3E%3Cpolygon points=%22596.9,213.6 565.0,341.7 438.1,378.1 343.1,286.4 375.0,158.3 501.9,121.9%22 fill=%22url(%23b)%22/%3E%3Cpolygon points=%22360.5,456.3 256.3,564.2 110.8,527.9 69.5,383.7 173.7,275.8 319.2,312.1%22 fill=%22url(%23b)%22/%3E%3Cpolygon points=%22323.7,447.1 245.9,527.7 137.2,500.6 106.3,392.9 184.1,312.3 292.8,339.4%22 fill=%22%230c0c0c%22/%3E%3Cpolygon points=%22296.5,440.3 238.2,500.7 156.6,480.4 133.5,399.7 191.8,339.3 273.4,359.6%22 fill=%22url(%23a)%22/%3E%3C/svg%3E") no-repeat center / contain;
+  pointer-events: none;
+}
+@media (max-width: 900px) {
+  .page-intro::before { width: 420px; height: 312px; right: -170px; opacity: .3; }
+}
