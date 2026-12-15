@@ -120,12 +120,12 @@
   animate();
 
   document.addEventListener('mouseover', function (e) {
-    if (e.target.closest('a, button, .btn, input, label')) {
+    if (e.target.closest('a, button, .btn, input, label, summary')) {
       bee.classList.add('is-hover');
     }
   });
   document.addEventListener('mouseout', function (e) {
-    if (e.target.closest('a, button, .btn, input, label')) {
+    if (e.target.closest('a, button, .btn, input, label, summary')) {
       bee.classList.remove('is-hover');
     }
   });

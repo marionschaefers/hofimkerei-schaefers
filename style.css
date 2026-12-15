@@ -1723,3 +1723,14 @@ footer {
 @media (max-width: 900px) {
   .page-intro::before { width: 420px; height: 312px; right: -170px; opacity: .3; }
 }
+
+/* Kacheln ohne Link (noch nichts im Angebot): nicht anklickbar, kein Hover-Effekt */
+.shop-category-card--soon { cursor: default; }
+.shop-category-card--soon:hover { transform: none; box-shadow: none; }
+
+/* Bienen-Cursor: auch über Zutaten-Aufklappern und nicht klickbaren Kacheln keinen zusätzlichen Mauszeiger zeigen */
+.has-bee-cursor summary,
+.has-bee-cursor .product-details summary,
+.has-bee-cursor label,
+.has-bee-cursor .shop-category-card--soon,
+.has-bee-cursor .wissen-card--soon { cursor: none; }
