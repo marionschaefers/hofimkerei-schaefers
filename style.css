@@ -1758,3 +1758,9 @@ footer {
 .maker-photo { max-width: 22rem; margin: 2rem auto 0; text-align: center; }
 .maker-photo img { display: block; width: 100%; height: auto; }
 .maker-photo figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--ink-soft); }
+
+/* Bömskes: hohe Tüten, gleiche Bildhöhe wie bei den Tüchern */
+#boemskes-pur .product-image,
+#boemskes-salbei .product-image,
+#boemskes-wildheidelbeere .product-image,
+#bienentasche .product-image { aspect-ratio: auto; height: 18rem; }
