@@ -1734,3 +1734,27 @@ footer {
 .has-bee-cursor label,
 .has-bee-cursor .shop-category-card--soon,
 .has-bee-cursor .wissen-card--soon { cursor: none; }
+
+/* Kleine Bildchen zum Durchklicken unter dem Produktfoto */
+.product-thumbs { display: flex; justify-content: center; gap: 0.4rem; padding: 0.6rem 0.6rem 0; }
+.product-thumb { flex: 0 1 3.6rem; min-width: 0; aspect-ratio: 1; padding: 0; border: 1px solid #E8E0D0; background: #fff; cursor: pointer; opacity: 0.65; }
+.product-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.product-thumb:hover, .product-thumb:focus-visible { opacity: 1; }
+.product-thumb[aria-pressed="true"] { opacity: 1; border: 2px solid #C8862E; }
+.has-bee-cursor .product-thumb { cursor: none; }
+
+/* Wachstücher und Beutel: Foto etwas kleiner und immer ganz sichtbar */
+[id^="tuch-"] .product-image,
+[id^="set-"] .product-image,
+[id^="brottuete-"] .product-image,
+#bienenwachstuecher-2er-set .product-image,
+#diy-box-bienentraum-gemuese .product-image { aspect-ratio: auto; height: 18rem; background: #fff; }
+[id^="tuch-"] .product-image img,
+[id^="set-"] .product-image img,
+[id^="brottuete-"] .product-image img,
+#bienenwachstuecher-2er-set .product-image img,
+#diy-box-bienentraum-gemuese .product-image img { object-fit: contain; padding: 0.6rem; }
+
+.maker-photo { max-width: 22rem; margin: 2rem auto 0; text-align: center; }
+.maker-photo img { display: block; width: 100%; height: auto; }
+.maker-photo figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--ink-soft); }
