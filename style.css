@@ -946,6 +946,8 @@ footer {
 .footer-legal a { color: #FFFFFF; transition: color var(--transition); white-space: nowrap; }
 .footer-legal a:hover { color: var(--gold); }
 .footer-legal .sep { margin: 0 0.6rem; color: var(--gold); }
+/* Fusszeile darf auf schmalen Bildschirmen umbrechen */
+.footer-legal { display: flex; flex-wrap: wrap; align-items: center; row-gap: 0.3rem; }
 
 /* ── COOKIE-BANNER ── */
 #site-consent {
