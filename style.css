@@ -1394,6 +1394,7 @@ footer {
 }
 
 .article strong { color: var(--ink); font-weight: 600; }
+.entsteht-card strong, .legal strong { color: var(--ink); font-weight: 600; }
 
 .article-pillars {
   display: flex;
