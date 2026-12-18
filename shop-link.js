@@ -6,8 +6,23 @@
 const SHOP_OFFEN = false;
 const SHOP_URL = 'https://hofimkerei-schaefers.sumupstore.com';
 
+// Vor dem Start: Hinweis "Unser Onlineshop startet am 1. Januar 2027" auf Startseite und Shop-Seiten.
+// Sobald SHOP_OFFEN = true ist, verschwindet der Hinweis von selbst.
+const SHOP_START_TEXT = 'Unser Onlineshop startet am 1. Januar 2027.';
+
 (function () {
-  if (!SHOP_OFFEN) return;
+  if (!SHOP_OFFEN) {
+    document.addEventListener('DOMContentLoaded', () => {
+      const hinweis = document.createElement('p');
+      hinweis.className = 'shop-start-note';
+      hinweis.textContent = SHOP_START_TEXT;
+      const hero = document.querySelector('.hero-buttons');
+      const kopf = document.querySelector('.page-intro .section-inner');
+      if (hero) hero.before(hinweis);
+      else if (kopf) kopf.append(hinweis);
+    });
+    return;
+  }
 
   function knopf(text, klasse) {
     const a = document.createElement('a');
