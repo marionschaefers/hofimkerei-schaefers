@@ -1770,7 +1770,10 @@ footer {
 #bienentasche .product-image { aspect-ratio: auto; height: 18rem; }
 
 /* EU-Pflichthinweis gesetzliche Gewährleistung (farbig, gut sichtbar) */
-.eu-notice { max-width: 38rem; margin: 0 auto; text-align: center; }
+.eu-notice { max-width: 18rem; margin: 0 auto; text-align: center; }
+.eu-notice a { display: block; cursor: zoom-in; }
+#gewaehrleistung .section-header { margin-bottom: 1.2rem; }
+#gewaehrleistung h2 { font-size: 1.2rem; }
 .eu-notice img { display: block; width: 100%; height: auto; border: 1px solid #d8d2c6; }
 .eu-notice figcaption { margin-top: 0.8rem; font-size: 0.9rem; color: var(--ink-soft); }
 
