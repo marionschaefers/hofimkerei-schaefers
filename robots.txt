@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hofimkerei-schaefers.de/sitemap.xml
