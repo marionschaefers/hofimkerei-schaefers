@@ -1431,6 +1431,7 @@ footer {
 }
 
 .article-image.vier-drei { aspect-ratio: 4 / 3; }
+.article .foto-zeile { margin: -1.2rem 0 2rem; font-size: 0.9rem; font-style: italic; text-align: center; }
 
 .article-image.wide {
   aspect-ratio: 16 / 9;
