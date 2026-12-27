@@ -1807,3 +1807,8 @@ footer {
 
 /* Ausverkaufte Produkte: bewusst eigene Klasse, damit shop-link.js hier keinen Bestell-Button einsetzt */
 .ausverkauft-status { font-size: 0.85rem; font-weight: 600; color: #8a4f12; }
+
+/* Video vom Bienentanz (Paulinas Wissen) */
+.tanz-video { max-width: 26rem; margin: 2.2rem auto; text-align: center; }
+.tanz-video video { display: block; width: 100%; height: auto; border-radius: 18px; background: #2a1c10; }
+.tanz-video figcaption { margin-top: 0.8rem; font-size: 0.92rem; line-height: 1.6; color: var(--ink-soft); }
