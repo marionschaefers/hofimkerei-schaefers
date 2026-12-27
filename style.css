@@ -466,6 +466,8 @@ nav a:hover {
   object-fit: cover;
 }
 
+.hero-image .hero-foto { object-position: 8% center; }
+
 .hero-placeholder {
   width: 100%;
   height: 100%;
@@ -660,6 +662,8 @@ nav a:hover {
 }
 
 .about-image { aspect-ratio: 4 / 5; }
+.about-split .about-foto { aspect-ratio: 4 / 3; }
+.about-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .about-placeholder {
   width: 100%;
@@ -1425,6 +1429,8 @@ footer {
   object-fit: cover;
   display: block;
 }
+
+.article-image.vier-drei { aspect-ratio: 4 / 3; }
 
 .article-image.wide {
   aspect-ratio: 16 / 9;
