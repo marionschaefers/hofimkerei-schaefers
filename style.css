@@ -1804,3 +1804,6 @@ footer {
   background: #fffdf8;
 }
 .hero-content .shop-start-note { display: table; margin: 0 0 1.4rem; }
+
+/* Ausverkaufte Produkte: bewusst eigene Klasse, damit shop-link.js hier keinen Bestell-Button einsetzt */
+.ausverkauft-status { font-size: 0.85rem; font-weight: 600; color: #8a4f12; }
