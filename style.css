@@ -699,13 +699,13 @@ nav a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
   margin-bottom: 3rem;
 }
 
 .wissen-card {
   background: var(--paper);
+  /* Trennlinien an den Kacheln selbst, damit unvolle Reihen weiß bleiben */
+  outline: 1px solid var(--line);
   padding: 2.6rem 1.8rem;
   display: flex;
   flex-direction: column;
@@ -719,6 +719,10 @@ nav a:hover {
 }
 
 .wissen-card h3 { font-size: 1.05rem; }
+.wissen-card:focus-visible { outline: 2px solid var(--gold); }
+
+/* "Weiterlesen" steht in jeder Kachel unten auf gleicher Höhe */
+.wissen-card .wissen-more, .wissen-card .wissen-soon { margin-top: auto; }
 
 .wissen-more {
   font-size: 0.76rem;
@@ -1732,6 +1736,12 @@ footer {
 .theme-natur .page-intro::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 520%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23E9BE62%22/%3E%3Cstop offset=%22.3%22 stop-color=%22%23C8862E%22/%3E%3Cstop offset=%22.6%22 stop-color=%22%23E0AC4E%22/%3E%3Cstop offset=%221%22 stop-color=%22%239C5A14%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22b%22 x1=%221%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23F3D58A%22/%3E%3Cstop offset=%22.5%22 stop-color=%22%23D49A3E%22/%3E%3Cstop offset=%221%22 stop-color=%22%23A9661B%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points=%22668.4,191.0 621.0,381.2 432.6,435.2 291.6,299.0 339.0,108.8 527.4,54.8%22 fill=%22%238A9A6B%22/%3E%3Cpolygon points=%22621.3,204.5 585.7,347.1 444.4,387.6 338.7,285.5 374.3,142.9 515.6,102.4%22 fill=%22%23fff%22/%3E%3Cpolygon points=%22585.7,214.7 559.1,321.4 453.4,351.7 374.3,275.3 400.9,168.6 506.6,138.3%22 fill=%22%23D9B86A%22/%3E%3Cpolygon points=%22360.5,456.3 256.3,564.2 110.8,527.9 69.5,383.7 173.7,275.8 319.2,312.1%22 fill=%22%23D9B86A%22/%3E%3Cpolygon points=%22323.7,447.1 245.9,527.7 137.2,500.6 106.3,392.9 184.1,312.3 292.8,339.4%22 fill=%22%23fff%22/%3E%3Cpolygon points=%22296.5,440.3 238.2,500.7 156.6,480.4 133.5,399.7 191.8,339.3 273.4,359.6%22 fill=%22%23B5683F%22/%3E%3C/svg%3E"); }
 @media (max-width: 900px) {
   .page-intro::before { width: 420px; height: 312px; right: -170px; opacity: .3; }
+}
+
+/* Seitenkopf mit mittigem Text: Waben nur so groß, dass sie neben dem Text bleiben */
+.page-intro--mitte::before { width: clamp(0px, calc(55vw - 300px), 595px); height: auto; aspect-ratio: 595 / 442; }
+@media (max-width: 900px) {
+  .page-intro--mitte::before { width: 130px; right: -55px; top: 0; transform: none; }
 }
 
 /* Kacheln ohne Link (noch nichts im Angebot): nicht anklickbar, kein Hover-Effekt */
