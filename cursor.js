@@ -91,7 +91,8 @@
     mouseX = e.clientX;
     mouseY = e.clientY;
     if (!visible) { beeX = mouseX; beeY = mouseY; }
-    bee.style.opacity = '1';
+    // Ueber Formularfeldern ausblenden, damit sie nichts verdeckt
+    bee.style.opacity = e.target.closest('input, textarea, select, .form-check, .mengen-wahl') ? '0' : '1';
     visible = true;
   });
 

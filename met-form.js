@@ -6,6 +6,15 @@
   const status = document.getElementById('met-status');
   const success = document.getElementById('met-success');
 
+  // Grosse Minus-/Plus-Knoepfe fuer die Flaschenzahl
+  form.querySelectorAll('.mengen-knopf').forEach(function (knopf) {
+    knopf.addEventListener('click', function () {
+      const feld = knopf.parentElement.querySelector('input');
+      const neu = Number(feld.value || 0) + Number(knopf.dataset.schritt);
+      feld.value = Math.min(Number(feld.max), Math.max(Number(feld.min), neu));
+    });
+  });
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 

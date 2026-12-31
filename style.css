@@ -1689,6 +1689,14 @@ footer {
 .form-check { display: flex; gap: 0.7rem; align-items: center; margin-bottom: 1.4rem; font-size: 0.95rem; }
 .form-check input { width: 1.15rem; height: 1.15rem; accent-color: var(--gold); }
 #reservieren { scroll-margin-top: 110px; }
+.mengen-wahl { display: flex; }
+.form-field .mengen-wahl input { min-width: 0; text-align: center; border-left: 0; border-right: 0; -moz-appearance: textfield; appearance: textfield; }
+.mengen-wahl input::-webkit-inner-spin-button, .mengen-wahl input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.mengen-knopf { flex: 0 0 3rem; font-size: 1.5rem; line-height: 1; color: var(--ink); background: var(--paper); border: 1px solid var(--line); cursor: pointer; }
+.mengen-knopf:hover, .mengen-knopf:focus-visible { border-color: var(--gold); background: var(--sand); }
+/* Ueber Formularfeldern tritt die Biene zur Seite, dort zeigt der normale Mauszeiger */
+.has-bee-cursor .mengen-wahl { cursor: default; }
+.has-bee-cursor .mengen-wahl .mengen-knopf, .has-bee-cursor .form-check, .has-bee-cursor .form-check input { cursor: pointer; }
 @media (max-width: 500px) { .reservierung-mengen { grid-template-columns: 1fr; } }
 .abholung-status { display: inline-block; margin-top: 1.2rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-deep); }
 .product-image.product-image--studio img { object-fit: contain; padding: 0; }

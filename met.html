@@ -127,15 +127,27 @@
       <div class="reservierung-mengen">
         <div class="form-field">
           <label for="menge-lieblich">Met Lieblich</label>
-          <input type="number" id="menge-lieblich" name="Met Lieblich" min="0" max="24" step="1" value="0" inputmode="numeric" />
+          <div class="mengen-wahl">
+            <button type="button" class="mengen-knopf" data-schritt="-1" aria-label="Met Lieblich: eine Flasche weniger">−</button>
+            <input type="number" id="menge-lieblich" name="Met Lieblich" min="0" max="24" step="1" value="0" inputmode="numeric" />
+            <button type="button" class="mengen-knopf" data-schritt="1" aria-label="Met Lieblich: eine Flasche mehr">+</button>
+          </div>
         </div>
         <div class="form-field">
           <label for="menge-kirschglut">Kirschglut</label>
-          <input type="number" id="menge-kirschglut" name="Kirschglut" min="0" max="24" step="1" value="0" inputmode="numeric" />
+          <div class="mengen-wahl">
+            <button type="button" class="mengen-knopf" data-schritt="-1" aria-label="Kirschglut: eine Flasche weniger">−</button>
+            <input type="number" id="menge-kirschglut" name="Kirschglut" min="0" max="24" step="1" value="0" inputmode="numeric" />
+            <button type="button" class="mengen-knopf" data-schritt="1" aria-label="Kirschglut: eine Flasche mehr">+</button>
+          </div>
         </div>
         <div class="form-field">
           <label for="menge-klassisch">Met Klassisch</label>
-          <input type="number" id="menge-klassisch" name="Met Klassisch" min="0" max="24" step="1" value="0" inputmode="numeric" />
+          <div class="mengen-wahl">
+            <button type="button" class="mengen-knopf" data-schritt="-1" aria-label="Met Klassisch: eine Flasche weniger">−</button>
+            <input type="number" id="menge-klassisch" name="Met Klassisch" min="0" max="24" step="1" value="0" inputmode="numeric" />
+            <button type="button" class="mengen-knopf" data-schritt="1" aria-label="Met Klassisch: eine Flasche mehr">+</button>
+          </div>
         </div>
       </div>
 
