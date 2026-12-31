@@ -1681,6 +1681,16 @@ footer {
 [id^="boemskes-"] .product-image img { object-fit: contain; padding: 0.8rem; }
 .product-image--studio { background: #fff; }
 .product-image--kerze { aspect-ratio: 4 / 5; }
+.product-image--flasche { aspect-ratio: 3 / 4; }
+.reservierung { max-width: 640px; }
+.reservierung > h2 { margin-bottom: 0.8rem; }
+.reservierung > p { margin-bottom: 1.8rem; color: var(--ink-soft); }
+.reservierung-mengen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1rem; }
+.form-check { display: flex; gap: 0.7rem; align-items: center; margin-bottom: 1.4rem; font-size: 0.95rem; }
+.form-check input { width: 1.15rem; height: 1.15rem; accent-color: var(--gold); }
+#reservieren { scroll-margin-top: 110px; }
+@media (max-width: 500px) { .reservierung-mengen { grid-template-columns: 1fr; } }
+.abholung-status { display: inline-block; margin-top: 1.2rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-deep); }
 .product-image.product-image--studio img { object-fit: contain; padding: 0; }
 .product-details { margin-bottom: 1rem; font-size: 0.85rem; color: var(--ink-soft); }
 .product-details summary { cursor: pointer; color: var(--gold-deep); font-weight: 600; margin-bottom: 0.5rem; }
