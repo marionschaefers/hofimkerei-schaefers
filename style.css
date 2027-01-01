@@ -1471,7 +1471,7 @@ footer {
 }
 
 .paulina-hero-image { display: flex; justify-content: center; }
-.paulina-hero-image img { width: 100%; max-width: 380px; height: auto; }
+.paulina-hero-image img { width: 100%; max-width: 380px; height: auto; border-radius: 24px; }
 
 .paulina-hero .accent {
   display: block;
@@ -1497,7 +1497,7 @@ footer {
   margin: 3.5rem 0;
 }
 
-.paulina-intro img { width: 150px; flex-shrink: 0; }
+.paulina-intro img { width: 260px; max-width: 100%; height: auto; flex-shrink: 0; border-radius: 20px; }
 .paulina-intro p { color: var(--ink-soft); font-size: 1.03rem; line-height: 1.85; margin-bottom: 0.8rem; }
 .paulina-intro p:last-child { margin-bottom: 0; }
 .paulina-intro strong { color: var(--ink); font-weight: 600; }
@@ -1571,7 +1571,7 @@ footer {
   padding: 2.8rem 3rem;
 }
 
-.paulina-teaser img { width: 130px; flex-shrink: 0; }
+.paulina-teaser img { width: 170px; height: auto; flex-shrink: 0; border-radius: 18px; }
 .paulina-teaser-eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; display: block; }
 .paulina-teaser h2 { font-size: 1.35rem; font-weight: 600; margin-bottom: 0.7rem; }
 .paulina-teaser p { color: var(--ink-soft); font-size: 0.98rem; line-height: 1.75; max-width: 460px; margin-bottom: 1.3rem; }
