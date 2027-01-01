@@ -3,7 +3,7 @@
 // zeigen weiter "Bald bestellbar". Zum Shop-Start (1. Januar 2027) hier auf true stellen,
 // dann bekommen alle Kacheln den Button "Im Onlineshop bestellen" und die Shop-Seiten
 // einen Button "Zum Onlineshop".
-const SHOP_OFFEN = false;
+const SHOP_OFFEN = true;
 const SHOP_URL = 'https://hofimkerei-schaefers.sumupstore.com';
 
 // Vor dem Start: Hinweis "Unser Onlineshop startet am 1. Januar 2027" auf Startseite und Shop-Seiten.
@@ -36,7 +36,7 @@ const SHOP_START_TEXT = 'Unser Onlineshop startet am 1. Januar 2027.';
 
   // "Bald bestellbar" in den Produktkacheln durch einen Bestell-Button ersetzen
   function kachelnUmstellen(wurzel) {
-    wurzel.querySelectorAll('.product-card .entsteht-status').forEach((status) => {
+    wurzel.querySelectorAll('.product-card .entsteht-status:not(.noch-nicht)').forEach((status) => {
       status.replaceWith(knopf('Im Onlineshop bestellen', 'btn btn-gold shop-order-btn'));
     });
   }
